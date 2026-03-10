@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitácora de Viaje | Eduardo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#inicio">INICIO</a></li>
+                <li><a href="#sobre-mi">SOBRE MÍ</a></li>
+                <li><a href="#experiencia">EXPERIENCIA</a></li>
+                <li><a href="#suscripcion">SUSCRIBIRSE</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h1>BITÁCORA EN EL CARIBE</h1>
+                <p>Sol • Arena • Mar turquesa</p>
+            </div>
+        </section>
+
+        <section id="sobre-mi" class="contenedor">
+            <div class="tarjeta-blanca sobre-mi-grid">
+                <img src="img/perfil.PNG" alt="Mi perfil" class="foto-perfil">
+                <div class="texto">
+                    <h2 class="titulo-seccion">Sobre mí</h2>
+                    <p>Hola, soy Eduardo, estudiante de ingeniería en sistemas computacionales. Soy orgullosamente de Cunduacán, Tabasco. Me encanta aprender nuevas cosas, principalmente en temas de algoritmos y programación.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="contenedor">
+            <article class="tarjeta-blanca">
+                <h2 class="titulo-lugar">🌴 Cancún: El Paraíso Azul</h2>
+                <p class="redaccion">Mi estancia en Cancún fue simplemente espectacular. Desde el primer momento, quedé impresionado por la intensidad del color turquesa del mar y la suavidad de su arena blanca. Pasé los días recorriendo la zona hotelera, disfrutando de la brisa marina y conociendo la increíble infraestructura turística que ofrece.</p>
+                <div class="galeria">
+                    <img src="img/cancun1.jpeg" alt="Cancún 1">
+                    <img src="img/cancun2.jpeg" alt="Cancún 2">
+                    <img src="img/cancun3.jpg" alt="Cancún 3">
+                </div>
+            </article>
+
+            <article class="tarjeta-blanca">
+                <h2 class="titulo-lugar">⛴️ Isla Mujeres: Magia y Calma</h2>
+                <p class="redaccion">Cruzar en ferry hacia Isla Mujeres fue como entrar en un mundo diferente. Lo que más disfruté fue recorrer toda la isla de punta a punta, sintiendo el viento. Playa Norte es una playa muy tranquila donde se puede apreciar la ciudad de Cancún, pero a unos pasos estás del lado del mar abierto.</p>
+                <div class="galeria">
+                    <img src="img/isla1.png" alt="Isla 1">
+                    <img src="img/isla2.jpeg" alt="Isla 2">
+                    <img src="img/isla3.jpeg" alt="Isla 3">
+                </div>
+            </article>
+        </section>
+
+        <section id="suscripcion" class="contenedor">
+            <div class="tarjeta-blanca form-suscripcion">
+                <h2 class="titulo-seccion">📩 ¡Suscríbete a mi Blog!</h2>
+                <p>Recibe noticias de mis próximas aventuras directamente en tu correo.</p>
+                <form id="contact-form">
+                    <input type="email" name="user_email" id="user_email" placeholder="Tu correo electrónico" required>
+                    <button type="submit" id="sub-btn">Suscribirse</button>
+                </form>
+                <p id="sub-message" style="margin-top: 10px; font-size: 0.8rem;"></p>
+            </div>
+        </section>
+    </main>
+
+    <div id="chat-icon" class="chat-icon">🤖</div>
+
+    <div id="chat-container" class="chat-container hidden">
+        <div class="chat-header">
+            <span>Asistente de Eduardo</span>
+            <button id="close-chat">✖</button>
+        </div>
+        <div id="chat-window" class="chat-window">
+            <div class="mensaje bot">¡Hola! Soy el asistente de Eduardo. ¿Qué te gustaría saber?</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Pregunta algo..." autocomplete="off">
+            <button id="send-btn">➤</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 - Bitácora de Viajes Personal | Eduardo - Cunduacán, Tabasco</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

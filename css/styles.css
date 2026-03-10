@@ -1,0 +1,59 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Poppins', sans-serif; background-color: #121212; color: #333; scroll-behavior: smooth; }
+header { background: #fff; padding: 20px; position: sticky; top: 0; z-index: 100; }
+nav ul { list-style: none; display: flex; justify-content: center; gap: 30px; }
+nav a { text-decoration: none; color: #000; font-weight: 800; font-size: 0.8rem; }
+
+.hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/portada.png') center/cover; height: 60vh; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+.contenedor { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+.tarjeta-blanca { background: white; border-radius: 15px; padding: 40px; margin-bottom: 30px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+.sobre-mi-grid { display: grid; grid-template-columns: 150px 1fr; gap: 30px; align-items: center; }
+.foto-perfil { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; }
+.titulo-seccion { color: #d81b60; margin-bottom: 10px; }
+.galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; }
+.galeria img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+
+/* --- Formulario de Suscripción --- */
+.form-suscripcion { text-align: center; border-top: 5px solid #d81b60; }
+#contact-form { display: flex; gap: 10px; justify-content: center; margin-top: 20px; }
+#user_email { padding: 12px; border: 1px solid #ddd; border-radius: 8px; width: 60%; }
+#sub-btn { padding: 12px 25px; background: #d81b60; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: bold; }
+
+/* --- Chatbot Flotante --- */
+.chat-icon {
+    position: fixed; bottom: 30px; right: 30px;
+    width: 60px; height: 60px; background: #d81b60;
+    border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 30px; color: white; cursor: pointer; z-index: 2000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: 0.3s;
+}
+.chat-icon:hover { transform: scale(1.1); }
+
+.chat-container {
+    position: fixed; bottom: 100px; right: 30px;
+    width: 350px; background: white; border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5); z-index: 2000;
+    display: flex; flex-direction: column; overflow: hidden;
+}
+
+.hidden { display: none !important; }
+
+.chat-header { background: #d81b60; color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center; font-weight: bold; }
+#close-chat { background: none; border: none; color: white; cursor: pointer; font-size: 1.2rem; }
+
+.chat-window { height: 300px; padding: 15px; overflow-y: auto; background: #f9f9f9; display: flex; flex-direction: column; gap: 10px; }
+.mensaje { padding: 10px 15px; border-radius: 15px; font-size: 0.85rem; max-width: 80%; }
+.bot { align-self: flex-start; background: #eee; }
+.user { align-self: flex-end; background: #0077b6; color: white; }
+
+.chat-input-area { padding: 15px; display: flex; gap: 8px; border-top: 1px solid #eee; background: white; }
+.chat-input-area input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 5px; color: #333; }
+.chat-input-area button { background: #d81b60; color: white; border: none; padding: 10px 15px; border-radius: 5px; cursor: pointer; }
+
+/* Animación Typing */
+.typing { display: flex; gap: 4px; padding: 5px; }
+.dot { width: 6px; height: 6px; background: #bbb; border-radius: 50%; animation: bounce 1.4s infinite ease-in-out; }
+.dot:nth-child(2) { animation-delay: 0.2s; } .dot:nth-child(3) { animation-delay: 0.4s; }
+@keyframes bounce { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1); } }
+
+footer { text-align: center; padding: 40px; color: #777; }
